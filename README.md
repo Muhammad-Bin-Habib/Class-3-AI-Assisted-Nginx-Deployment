@@ -11,6 +11,9 @@ This assignment demonstrates hosting an existing web application on an AWS EC2 U
 - CSS
 - JavaScript
 
+## LinkedIn Link
+https://lnkd.in/p/d2BteDvz
+
 ## Deployment Environment
 - **Cloud Platform:** AWS
 - **Instance OS:** Ubuntu
